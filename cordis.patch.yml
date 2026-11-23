@@ -1,0 +1,5 @@
+- insert:
+    - id: mcc-main
+      name: "@xyb-community/merkel-cell-carcinoma-workbench"
+      config:
+        root: !!js dshHomePath('mcc')

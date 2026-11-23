@@ -1,0 +1,28 @@
+{
+  "packageName": "@xyb-community/merkel-cell-carcinoma-workbench",
+  "title": "小默宝 MerkelPal · 默克尔细胞癌（MCC）患者与照护者工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/merkel-cell-carcinoma-workbench",
+  "description": "默克尔细胞癌（MCC · 小默宝 MerkelPal · NCCN #44 / 罕见病 #19）患者与照护者的本机优先工作台：CK20/MCPyV 病理与免疫抑制背景档案、广泛切除与前哨淋巴结活检（SLNB）及辅助放疗追踪、PD-1/PD-L1 免疫治疗与 irAE 不良反应监测、NSE/LDH/ALT/TSH/血象指标与小粉宝风格一图秀、临床试验三档匹配与私密三出口隔离",
+  "slug": "mcc",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "默克尔细胞癌（MCC）患者本人、免疫抑制高危人群及协助记录的家属照护者",
+  "scenario": "皮损活检与 CK20/MCPyV 病理建档、AJCC 分期与 SLNB/手术切缘/辅助放疗节点记录、晚期/复发 PD-1/PD-L1 免疫治疗周期与 irAE（肝酶/甲功/皮疹/疲劳）监测、临床试验匹配与复诊沟通准备",
+  "coreFlow": [
+    "进入工作台并配置本机病历持久化安全目录",
+    "录入并追踪 NSE、LDH、MCPyV 抗体滴度、ALT、TSH、中性粒细胞 ANC、irAE 自评等级与光防护执行评分等 4 组 8 项核心指标",
+    "记录原发皮损部位/病理与 SLNB 淋巴结状态、手术/辅助放疗/免疫治疗历程及不良反应流水",
+    "检索匹配 MCC 临床试验并导出复诊沟通摘要（私密记录三出口隔离）"
+  ],
+  "completion": "完成 MCC 病理与分期档案、手术/SLNB/放疗/免疫治疗历程与 irAE 监测、临床试验精准匹配及复诊摘要导出，全量持久化于本机 SQLite",
+  "disease": {
+    "name": "默克尔细胞癌",
+    "en": "Merkel Cell Carcinoma",
+    "slug": "mcc",
+    "brandZh": "小默宝",
+    "brandEn": "MerkelPal",
+    "catalogNo": "NCCN #44 / 罕见病 #19",
+    "logoChar": "默",
+    "icd10": "C4A"
+  }
+}

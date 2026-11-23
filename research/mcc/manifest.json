@@ -1,0 +1,40 @@
+{
+  "topic": "merkel cell carcinoma",
+  "year": "2026",
+  "snapshotDate": "2026-11-23",
+  "retrievedAt": "2026-11-23T01:59:44.437Z",
+  "source": "ClinicalTrials.gov API v2",
+  "tool": "scripts/fetch-mcc-trials-2026.mjs",
+  "queries": [
+    {
+      "param": "query.cond",
+      "keyword": "merkel cell carcinoma",
+      "note": "默克尔细胞癌英文标准疾病检索"
+    },
+    {
+      "param": "query.cond",
+      "keyword": "merkel cell cancer",
+      "note": "默克尔细胞癌别称补充检索"
+    }
+  ],
+  "recordCount": 161,
+  "dbCount": 161,
+  "sourceStatusRows": 2,
+  "relevantCount": 156,
+  "interventionalCount": 146,
+  "recruitingOrPlannedCount": 39,
+  "chinaSiteCount": 0,
+  "honesty": {
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；试验状态源自登记快照，就诊前须由主治团队核实入排标准",
+    "registryCoverage": "本次快照仅直接调用 ClinicalTrials.gov API v2；中国本土试验（ChiCTR/CDE）需额外补充登记核查",
+    "mergeRule": "按 NCT 登记号唯一去重合并"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "552f47a2331d13abde8ce5b4c3ac094e84a8f4f8f67e99e70019d7d63616fe00"
+    },
+    "mcc_trials_2026.sqlite": {
+      "sha256": "29efe53d3acb204d7da8d93dd2672028d4e9ef8935107250116a8bc150834679"
+    }
+  }
+}
